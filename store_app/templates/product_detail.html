@@ -1,0 +1,21 @@
+<!--<p>{{product.product_name}}</p>-->
+<!--<p>{{product.price}}</p>-->
+<!--<p>{{product.description}}</p>-->
+<!--<p>{{product.phone_number}}</p>-->
+<!--<p>{{product.product_type}}</p>-->
+<!--<p>{{product.created_date}}</p>-->
+<li>
+<p>Название: {{product.product_name}}</p>
+<p>Цена: {{product.price}}</p>
+<p>Год: {{product.year}}</p>
+<p>Пробег: {{product.mileage}}</p>
+<p>Цвет: {{product.color}}</p>
+<p>Двигатель: {{product.product_volume}}</p>
+<p>Дата: {{product.created_date}}</p>
+
+{% if product.image %}
+<img src="{{ product.image.url }}">
+{% else %}
+<p><h1>NO IMAGE</h1></p>
+{% endif %}
+</li>
